@@ -79,3 +79,7 @@ body.gallery-is-open { overflow: hidden; }
   .gallery-choices { grid-template-columns: 1fr 1fr; gap: .4rem; }
   .gallery-choices button { font-size: .78rem; padding: .6rem; }
 }
+
+/* Three product views visible before opening the KettleCoach gallery. */
+.project-screenshot--trio { gap: .3rem; }
+.project-screenshot--trio > img { width: calc((100% - .6rem) / 3); flex: 0 0 calc((100% - .6rem) / 3); object-fit: contain; }
